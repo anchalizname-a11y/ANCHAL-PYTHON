@@ -1,0 +1,6 @@
+tuple=(1,2,3,4,5,6,6,7)
+print(tuple)
+print(tuple.index(5))
+print(tuple.count(6))
+print(tuple[2:4])
+print(len(tuple))
