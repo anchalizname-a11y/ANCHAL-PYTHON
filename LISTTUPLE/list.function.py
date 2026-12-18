@@ -1,15 +1,17 @@
 list=[1,2,3,4,5,2,2,2]
 # print(list)
-# print(list.index(5)) for value
-# print(list[2]) for index
-
-# print(list[0:5:2])(start,end,skip) slicing
+# print(list.index(5)) 
+# print(list[2]) 
+# slicing
+# (start,end,skip) 
+# print(list[0:5:2])
 
 # list.reverse()
 # print(list)
 
+# accending
 # list.sort()
-# print(list) accending
+# print(list) 
 
 # list.sort(reverse=True)
 # print(list)
@@ -28,13 +30,17 @@ list=[1,2,3,4,5,2,2,2]
 # list.pop()
 # print(list)
 
-# list.pop(2)deleting by index
-
-# list.append(20)
+# deleting by index
+# list.pop(2)
 # print(list)
 
-# print(list.count(2))
+# list.append(9)
+# print(list)
 
+# print(list.count(1))
+
+
+# delete by value
 # list.remove(2)  
-# print(list)  delete by value
+# print(list)  
 

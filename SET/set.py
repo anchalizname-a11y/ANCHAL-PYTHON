@@ -33,7 +33,7 @@ student={
     "age":22,
     "class":"12th"
 }
-# student.update([{"roll no":100,"course":"bca"}])
+# student.update({"roll no":100,"course":"bca"})
 # print(student)
 # student.clear()
 # print(student)
