@@ -74,5 +74,15 @@
 # CHECK DIGIT IS EVEV AND ODD
 num=int(input("ENTER ANY NUMBER : "))
 i=0
-while(i>0):
+o=num
+while(num>0):
+    r=num%10
+    i=i*10+r
+    num=num//10
+if(o==i):
+        print("palindrome",o)
+else:
+        print("invalid")
+
+
     

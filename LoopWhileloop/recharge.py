@@ -2,7 +2,7 @@ reach={
     "small":200,
     "medium":300,
     "large":500,
-    "unlimited":999,
+    "unlimited":1200,
 }
 
 print('''   
@@ -26,12 +26,17 @@ while True:
        plan=input("enter your plan : ")
        print("your selected plan",reach[plan])
     elif(choice==3):
-        succ=input("enter your name")
+        succ=input("enter your plan name : ")
         if succ in reach:
             price=reach[succ]
             if(b>price):
              b=b-price
              print("your recharge is successful")
+            elif(b<price):
+                print("YOUR AMOUNT IS LOW ")
+            else:
+                print("INVALID ")
+    
     elif(choice==4):
         print("YOUR BALANCE IS : ",b)
     elif(choice==5):
